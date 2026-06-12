@@ -1,3 +1,4 @@
+
 # Developer Profile Card 🚀
 
 A modern developer profile card built using HTML and CSS.
@@ -34,3 +35,7 @@ This project showcases a professional developer profile card with modern UI desi
 **Ojashvi Singh Rajput**
 
 Placement Preparation Journey – Day 1
+=======
+# developer-profile-card
+A modern developer profile card built using HTML and CSS featuring glassmorphism design, responsive layout, contact section, and resume integration.
+
